@@ -20,16 +20,21 @@ Every version is signed, and My CAD takes nothing without that signature.
 
 ## What it does
 - **Sketches**: rectangles, circles, slots, polygons, ellipses, lines, arcs and smooth curves, with dimensions and rules like parallel, equal, tangent and symmetric. Trim, extend, offset, mirror and repeat them, or put a photo behind and draw over it.
-- **Parts**: extrude, revolve, sweep, loft, springs, ribs, holes, fillets, chamfers, shells, patterns and mirrors. Change any step later and the rest follows.
+- **Parts**: extrude, revolve, sweep, loft, springs, ribs, holes, fillets, chamfers, shells, patterns and mirrors. Scale a part, or make its ends round, sloped or domed. Change any step later and the rest follows.
+- **Surfaces** for shapes that sweep and loft can't make: blend and trim them, then close them up to a solid or give them a thickness.
 - **Scans and meshes**: an STL or a point cloud becomes a part with real faces, edges and radii that you can change, or lines and arcs in a sketch.
-- **Text and logos** in any font on your PC or from an SVG file, standing out or cut in.
+- **Text and logos** in any font on your PC or from an SVG file, standing out or cut in, on flat sides and around round ones.
 - **Threads and lids** that you can print: screws, nuts and jar lids, lids that snap on or turn on, and a test piece that shows how much room your printer needs.
 - **Assemblies** with joints that move, and a check for parts that run into each other.
+- **Moving machines**: gears, racks, belts, screws and cranks that drive each other.
 - **Holes for real screws**, and the hardware that goes in: bolts, nuts, washers, wood screws, heat-set inserts, bearings, magnets and hinges.
-- **Boards, tubes and frames** in the sizes that stores sell.
+- **Boards, tubes and frames** in the sizes that stores sell, with **wood joints** like dovetails, tenons and finger joints cut into both boards.
+- **Sheet metal** with bends and hems, laid out flat for a laser cutter.
 - **Materials and colors** for anything you build, with weight and cost.
+- **A strength check** that shows where a part gives first and how far it bends. It can't prove that something is safe.
+- **Real objects** to design around, like phones, cards, mugs and cans, and a tool that makes card slots.
 - **Plans**: drawings with sizes, cut lists and build steps as a PDF, life-size templates, and DXF or SVG for a laser or CNC.
-- **3D printing**: 3MF, STL and STEP files, or straight to Bambu Studio. Too big for the plate? It cuts the part into pieces that line up with pins.
+- **3D printing**: 3MF, STL and STEP files, or straight to Bambu Studio. Too big for the plate? It cuts the part into pieces that line up with pins. Bars and handles can get an underside that prints without support.
 - **Files from other programs**: STEP files open as parts you can change. Build around STL, 3MF and OBJ files, and take outlines from DXF and SVG.
 - Millimeters, centimeters or inches, also as fractions.
 
