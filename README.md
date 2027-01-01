@@ -4,7 +4,7 @@ Make things in 3D on your own PC, with exact sizes and a history you can go back
 
 ### [Download My CAD](https://github.com/Sheildor/my-cad/releases/download/installer/My-CAD-Setup.exe)
 
-![My CAD with the example part open](my-cad.png)
+![My CAD with three designs open in tabs](my-cad.png)
 
 ## Installing it
 1. Click the download above and open **My-CAD-Setup.exe**. Your browser may ask whether to keep the file: keep it.
@@ -36,15 +36,20 @@ Every version is signed, and My CAD takes nothing without that signature.
 - **Plans**: drawings with sizes, cut lists and build steps as a PDF, life-size templates, and DXF or SVG for a laser or CNC.
 - **3D printing**: 3MF, STL and STEP files, or straight to Bambu Studio. Too big for the plate? It cuts the part into pieces that line up with pins. Bars and handles can get an underside that prints without support.
 - **Files from other programs**: STEP files open as parts you can change. Build around STL, 3MF and OBJ files, and take outlines from DXF and SVG.
+- **Arrows**: drag a size right in the picture, and see what comes out before you press OK.
+- **Tabs**: all your designs in one window, and any of them on your second screen.
+- **AI, if you want it**: connect Claude, ChatGPT's app for Windows, Google Antigravity, Grok Build and others, say what you need, and watch them build or change it right in your window. For an AI in the browser or on your phone there is copy and paste. It's off until you connect one (Help > Connect an AI).
 - Millimeters, centimeters or inches, also as fractions.
+
+![An edge gets round before you press OK, and an arrow drags its radius](arrows.png)
 
 ![A rough mesh becomes a part with real faces, and then a hole gets another radius](scan.png)
 
 New to 3D? **Help > Tutorial** walks you through your first part in about five minutes. **View > Simple mode** keeps just the basics on the screen. Rest the mouse on any button to see how it works.
 
 ## Good to know
-- Your designs are ordinary files on your own PC. My CAD sends nothing anywhere: it only reads this page to see whether there is a new version.
-- To remove it: Windows Settings > Apps > My CAD > Uninstall. Your designs stay.
+- Your designs are ordinary files on your own PC. My CAD sends nothing anywhere: it only reads this page to see whether there is a new version. Only when you connect an AI, what that AI looks at goes to the company that runs it.
+- To remove it: Windows Settings > Apps > My CAD > Uninstall. Your designs stay. If an AI is connected, first click **Disconnect** next to it under Help > Connect an AI, or that app goes on looking for My CAD. In Claude, take it out under Extensions in its settings.
 - It's free and comes without any warranty. Check sizes and strength yourself before you build something that has to hold.
 - STEP files, and the solids inside of designs from other people, are read by a small helper that Windows keeps locked up. No program is perfectly safe, though, so open files from people you know.
 - Something wrong? Write it under [Issues](https://github.com/Sheildor/my-cad/issues), with what you did just before. Everyone can read that. The file `mycad.log` in the folder `.mycad` in your user folder often says more. Look through it before you post it: names of your files and folders can be in there.
